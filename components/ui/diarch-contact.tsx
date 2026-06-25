@@ -2,20 +2,24 @@
 
 import { motion } from "framer-motion";
 import { Mail, MapPin, Phone, ArrowRight } from "lucide-react";
-import { useState } from "react";
+import { useActionState } from "react";
+
+import { sendEnquiry, type EnquiryState } from "@/app/contact/actions";
+
+const INITIAL_STATE: EnquiryState = { ok: false, message: "" };
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 const GREEN = "#3A5226";
 const CREAM = "#E1E0CC";
 
 const details: { icon: React.ComponentType<{ className?: string }>; label: string; value: string }[] = [
-  { icon: Mail, label: "Email", value: "trade@diarchgo.com" },
-  { icon: Phone, label: "Phone", value: "+971 4 000 0000" },
-  { icon: MapPin, label: "Head office", value: "Dubai · United Arab Emirates" },
+  { icon: Mail, label: "Email", value: "info@diarchinternational.com" },
+  { icon: Phone, label: "Phone", value: "+91 9229266955" },
+  { icon: MapPin, label: "Head office", value: "Diarch Group Plot No 12 Community Center Oklaha Phase One – 110020" },
 ];
 
 const DiarchContact = () => {
-  const [sent, setSent] = useState(false);
+  const [state, formAction, pending] = useActionState(sendEnquiry, INITIAL_STATE);
 
   return (
     <section
@@ -62,10 +66,7 @@ const DiarchContact = () => {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.1, ease: EASE }}
-          onSubmit={(e) => {
-            e.preventDefault();
-            setSent(true);
-          }}
+          action={formAction}
           className="flex flex-col gap-4 rounded-[2rem] p-8 md:p-10"
           style={{ backgroundColor: GREEN }}
         >
@@ -75,6 +76,7 @@ const DiarchContact = () => {
                 {field}
               </span>
               <input
+                name={field.toLowerCase()}
                 type={field === "Email" ? "email" : "text"}
                 required={field !== "Company"}
                 className="rounded-xl border bg-transparent px-4 py-3 text-sm outline-none transition-colors focus:border-[#E1E0CC]"
@@ -88,6 +90,7 @@ const DiarchContact = () => {
               What do you want to source or ship?
             </span>
             <textarea
+              name="enquiry"
               rows={4}
               required
               className="resize-none rounded-xl border bg-transparent px-4 py-3 text-sm outline-none transition-colors focus:border-[#E1E0CC]"
@@ -97,10 +100,11 @@ const DiarchContact = () => {
 
           <button
             type="submit"
-            className="group mt-2 inline-flex items-center justify-center gap-2 self-start rounded-full py-2 pl-6 pr-2 text-sm font-medium transition-all hover:gap-3"
+            disabled={pending || state.ok}
+            className="group mt-2 inline-flex items-center justify-center gap-2 self-start rounded-full py-2 pl-6 pr-2 text-sm font-medium transition-all hover:gap-3 disabled:opacity-70"
             style={{ backgroundColor: CREAM, color: "#000" }}
           >
-            {sent ? "Thanks — we'll be in touch" : "Send enquiry"}
+            {pending ? "Sending…" : state.ok ? "Thanks — we'll be in touch" : "Send enquiry"}
             <span
               className="flex h-9 w-9 items-center justify-center rounded-full transition-transform group-hover:scale-110"
               style={{ backgroundColor: GREEN }}
@@ -108,6 +112,12 @@ const DiarchContact = () => {
               <ArrowRight className="h-4 w-4" style={{ color: CREAM }} />
             </span>
           </button>
+
+          {state.message && !state.ok && (
+            <p className="text-sm" style={{ color: "rgba(225,224,204,0.8)" }} aria-live="polite">
+              {state.message}
+            </p>
+          )}
         </motion.form>
       </div>
     </section>
