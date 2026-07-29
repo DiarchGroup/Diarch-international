@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { useRef } from "react";
 
-import farmBg from "@/public/farm1.png";
+import farmBg from "@/public/farm.jpg";
 
 /* ---------------- WordsPullUp ---------------- */
 interface WordsPullUpProps {
