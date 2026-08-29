@@ -5,11 +5,14 @@ import { DiarchPageHeader } from "@/components/ui/diarch-page-header";
 import { DiarchMarkets } from "@/components/ui/diarch-markets";
 import { DiarchNetworkGlobe } from "@/components/ui/diarch-network-globe";
 import { DiarchFooter } from "@/components/ui/diarch-footer";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Markets · Diarch International",
-  description: "Forty-plus destination markets across five continents, served reliably.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Export Markets",
+  description: "Forty-plus destination markets across five continents, served reliably by Diarch International.",
+  path: "/markets",
+  image: "/heroMarkets.jpg",
+});
 
 export default function MarketsPage() {
   return (

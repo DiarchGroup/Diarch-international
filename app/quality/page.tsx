@@ -4,11 +4,14 @@ import { DiarchHeroQuality } from "@/components/ui/diarch-hero-quality";
 import { DiarchPageHeader } from "@/components/ui/diarch-page-header";
 import { DiarchQuality } from "@/components/ui/diarch-quality";
 import { DiarchFooter } from "@/components/ui/diarch-footer";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Quality · Diarch International",
-  description: "Source-verified, lab-tested and tracked end to end. Quality you can trace.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Quality & Assurance",
+  description: "Source-verified, lab-tested and tracked end to end — quality you can trace on every Diarch International shipment.",
+  path: "/quality",
+  image: "/heroQuality.png",
+});
 
 export default function QualityPage() {
   return (

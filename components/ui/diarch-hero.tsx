@@ -94,7 +94,7 @@ const DiarchHero = () => {
         {/* Background image */}
         <Image
           src={farmBg}
-          alt="Diarch farm exports"
+          alt="Diarch International farm produce ready for export"
           fill
           priority
           placeholder="blur"
@@ -113,11 +113,13 @@ const DiarchHero = () => {
           <div className="grid grid-cols-12 items-end gap-4">
 
             <div className="col-span-12 lg:col-span-8">
-              <h1
-                className="px-1 sm:px-2 pb-2 sm:pb-4 font-medium leading-[0.85] tracking-[-0.07em] text-[18vw] sm:text-[17vw] md:text-[16vw] lg:text-[14vw] xl:text-[13vw]"
-                style={{ color: "#E1E0CC" }}
-              >
-                <WordsPullUp text="Diarch"/>
+              <h1 className="px-1 sm:px-2 pb-2 sm:pb-4" style={{ color: "#E1E0CC" }}>
+                <span className="block font-medium leading-[0.85] tracking-[-0.07em] text-[18vw] sm:text-[17vw] md:text-[16vw] lg:text-[14vw] xl:text-[13vw]">
+                  <WordsPullUp text="Diarch" />
+                </span>
+                <span className="mt-2 block max-w-2xl text-base font-normal tracking-tight opacity-90 sm:text-lg md:text-xl">
+                  <WordsPullUp text="Global Agri-Commodity Exports — Grains, Spices, Pulses & Produce" />
+                </span>
               </h1>
             </div>
 

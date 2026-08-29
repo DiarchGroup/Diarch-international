@@ -13,7 +13,7 @@ const DiarchHeroProducts = () => {
       <div className="relative h-full w-full overflow-hidden ">
         <Image
           src={farmBg}
-          alt="Diarch farm exports"
+          alt="Diarch International agri-commodity products ready for export"
           fill
           priority
           placeholder="blur"

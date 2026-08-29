@@ -13,7 +13,7 @@ const DiarchHeroQuality = () => {
       <div className="relative h-full w-full overflow-hidden ">
         <Image
           src={farmBg}
-          alt="Diarch farm exports"
+          alt="Diarch International quality inspection and lab testing"
           fill
           priority
           placeholder="blur"

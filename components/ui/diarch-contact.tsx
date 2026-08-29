@@ -15,7 +15,7 @@ const CREAM = "#E1E0CC";
 const details: { icon: React.ComponentType<{ className?: string }>; label: string; value: string }[] = [
   { icon: Mail, label: "Email", value: "info@diarchinternational.com" },
   { icon: Phone, label: "Phone", value: "+91 9229266955" },
-  { icon: MapPin, label: "Head office", value: "Diarch Group Plot No 12 Community Center Oklaha Phase One – 110020" },
+  { icon: MapPin, label: "Head office", value: "Plot No 12, Community Center, Okhla Phase One, New Delhi 110020, India" },
 ];
 
 const DiarchContact = () => {

@@ -4,11 +4,14 @@ import { DiarchHeroContact } from "@/components/ui/diarch-hero-contact";
 import { DiarchPageHeader } from "@/components/ui/diarch-page-header";
 import { DiarchContact } from "@/components/ui/diarch-contact";
 import { DiarchFooter } from "@/components/ui/diarch-footer";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact · Diarch International",
-  description: "Tell us what you need to move and where. We respond within one business day.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Contact Us",
+  description: "Tell Diarch International's trade desk what you need to move and where. We respond within one business day.",
+  path: "/contact",
+  image: "/heroContact.png",
+});
 
 export default function ContactPage() {
   return (
