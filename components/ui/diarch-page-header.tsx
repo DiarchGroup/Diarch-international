@@ -28,7 +28,8 @@ const DiarchPageHeader = ({ kicker, title, intro }: PageHeaderProps) => {
           {kicker}
         </motion.span>
 
-        <motion.h1
+        {/* h2: the page's H1 is set by its hero section above this header. */}
+        <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -36,7 +37,7 @@ const DiarchPageHeader = ({ kicker, title, intro }: PageHeaderProps) => {
           className="mt-4 max-w-4xl text-4xl font-medium leading-[0.9] tracking-[-0.05em] text-black sm:text-5xl md:text-6xl lg:text-7xl"
         >
           {title}
-        </motion.h1>
+        </motion.h2>
 
         <motion.p
           initial={{ opacity: 0, y: 30 }}

@@ -19,11 +19,10 @@ const routes: Record<string, string> = {
   Markets: "/markets",
   Quality: "/quality",
   Contact: "/contact",
-  // All product categories funnel to the products page.
-  Grains: "/products",
-  Produce: "/products",
-  Spices: "/products",
-  Pulses: "/products",
+  Grains: "/products/grains",
+  Produce: "/products/produce",
+  Spices: "/products/spices",
+  Pulses: "/products/pulses",
 };
 
 /* Decorative tropical leaf */
@@ -88,6 +87,15 @@ const DiarchFooter = () => {
               <p className="mt-4 text-sm leading-relaxed" style={{ color: "rgba(225,224,204,0.6)" }}>
                 A global exports house connecting trusted producers with markets worldwide.
               </p>
+              <div className="mt-6 flex flex-col gap-1 text-sm" style={{ color: "rgba(225,224,204,0.6)" }}>
+                <span>Plot No 12, Community Center, Okhla Phase One, New Delhi 110020, India</span>
+                <a href="tel:+919229266955" className="hover:underline" style={{ color: "rgba(225,224,204,0.8)" }}>
+                  +91 92292 66955
+                </a>
+                <a href="mailto:info@diarchinternational.com" className="hover:underline" style={{ color: "rgba(225,224,204,0.8)" }}>
+                  info@diarchinternational.com
+                </a>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 sm:gap-14">
