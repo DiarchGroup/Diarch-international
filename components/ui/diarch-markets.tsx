@@ -41,7 +41,7 @@ const DiarchMarkets = () => {
               style={{ backgroundColor: "#E1E0CC" }}
             >
               <span className="text-4xl font-medium tracking-tight text-black sm:text-5xl">{s.value}</span>
-              <span className="text-xs uppercase tracking-[0.15em] text-black/45">{s.label}</span>
+              <span className="text-xs uppercase tracking-[0.15em] text-black/65">{s.label}</span>
             </motion.div>
           ))}
         </div>
