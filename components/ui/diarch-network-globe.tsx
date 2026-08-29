@@ -32,7 +32,7 @@ const DiarchNetworkGlobe = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, ease: EASE }}
-            className="text-xs font-medium uppercase tracking-[0.3em] text-black/45"
+            className="text-xs font-medium uppercase tracking-[0.3em] text-black/65"
           >
             Live network
           </motion.span>

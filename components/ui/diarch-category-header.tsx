@@ -24,7 +24,7 @@ const DiarchCategoryHeader = ({ kicker, title, intro }: CategoryHeaderProps) => 
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: EASE }}
-          className="text-xs font-medium uppercase tracking-[0.3em] text-black/45"
+          className="text-xs font-medium uppercase tracking-[0.3em] text-black/65"
         >
           {kicker}
         </motion.span>

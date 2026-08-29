@@ -83,7 +83,7 @@ const Row = ({ row, flip }: { row: AboutRow; flip: boolean }) => {
         transition={{ duration: 0.9, delay: 0.1, ease }}
         className={`flex flex-col gap-6 ${flip ? "lg:order-1" : "lg:order-2"}`}
       >
-        <span className="inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.25em] text-black/45">
+        <span className="inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.25em] text-black/65">
           <span className="h-px w-8 bg-black/30" />
           {row.kicker}
         </span>
@@ -102,7 +102,7 @@ const Row = ({ row, flip }: { row: AboutRow; flip: boolean }) => {
               <span className="text-3xl font-medium tracking-tight text-black sm:text-4xl">
                 {s.value}
               </span>
-              <span className="mt-1 text-xs uppercase tracking-[0.15em] text-black/45">
+              <span className="mt-1 text-xs uppercase tracking-[0.15em] text-black/65">
                 {s.label}
               </span>
             </div>
@@ -129,7 +129,7 @@ const DiarchAbout = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={headInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="text-xs font-medium uppercase tracking-[0.3em] text-black/45"
+          className="text-xs font-medium uppercase tracking-[0.3em] text-black/65"
         >
           About Diarch
         </motion.span>

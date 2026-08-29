@@ -69,6 +69,7 @@ const DiarchNavbar = () => {
             <Link
               key={item.href}
               href={item.href}
+              aria-label={item.label}
               className={cn(
                 "relative cursor-pointer rounded-full px-4 py-2 text-xs font-medium transition-colors sm:px-6 sm:text-sm",
                 isActive ? "text-[#171717]" : "text-[#171717]/60 hover:text-[#171717]",
@@ -76,7 +77,7 @@ const DiarchNavbar = () => {
             >
               <span className="hidden md:inline">{item.label}</span>
               <span className="md:hidden">
-                <Icon size={18} strokeWidth={2.25} />
+                <Icon size={18} strokeWidth={2.25} aria-hidden="true" />
               </span>
               {isActive && (
                 <motion.div

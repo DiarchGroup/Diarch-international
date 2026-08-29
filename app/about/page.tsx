@@ -24,7 +24,7 @@ export default function AboutPage() {
       />
       <section className="w-full px-4 pb-24 sm:px-6 md:px-10 md:pb-32" style={{ backgroundColor: "#E1E0CC" }}>
         <div className="mx-auto max-w-6xl border-t border-black/10 pt-10">
-          <span className="text-xs font-medium uppercase tracking-[0.3em] text-black/45">
+          <span className="text-xs font-medium uppercase tracking-[0.3em] text-black/65">
             Head office
           </span>
           <div className="mt-4 flex flex-col gap-1 text-base text-black sm:text-lg">
